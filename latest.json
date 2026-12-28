@@ -1,14 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "2.0.5",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.5/wuling-wear_2.0.5.apk",
-  "md5": "205f1ca5a16099b66d60295a25b52c4e",
-  "size": 7083258,
+  "versionCode": 7,
+  "versionName": "2.0.6",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.6/wuling-wear_2.0.6.apk",
+  "md5": "d1cf62c49168cd7ffce618daf4f77825",
+  "size": 8149586,
   "changelog": [
-    "## 五菱车控手表端 2.0.5",
-    "- 修一直连不上：巡检不再打断在途扫描与连接",
-    "- 一轮尝试给足 15 秒，失败隔 2 秒重试",
-    "- 点连接为强制重连，连上后不会被保活踢掉",
-    "- 圆屏排版收窄居中，标题与状态不再被裁"
+    "## 五菱车控手表端 2.0.6",
+    "- 新增表盘磁贴：表盘右滑看电量、续航、车锁状态",
+    "- 磁贴上直接解锁、上锁、寻车、关窗",
+    "- 点完自动退出并刷新卡片"
   ]
 }
