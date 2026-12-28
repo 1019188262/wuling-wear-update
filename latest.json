@@ -1,0 +1,15 @@
+{
+  "versionCode": 1,
+  "versionName": "2.0.0",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.0/wuling-wear_2.0.0.apk",
+  "md5": "d2d042df79c9619149c6ea6d5e70a43b",
+  "size": 7050490,
+  "changelog": [
+    "## 五菱车控手表端 2.0.0",
+    "- 版本号从 2.0.0 起算，与手机端规则对齐",
+    "- 车牌：云端 carInfo.carPlate 有就显示，为空才允许手表本机手填",
+    "- 令牌过期改为无限静默续期，只有密码错/账号冻结才要求手动登录",
+    "- 退出登录同时清掉车牌与绑定的车机 MAC",
+    "- 去掉内置车机 MAC"
+  ]
+}
