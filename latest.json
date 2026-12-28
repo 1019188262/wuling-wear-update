@@ -1,13 +1,13 @@
 {
-  "versionCode": 10,
-  "versionName": "2.0.9",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.9/wuling-wear_2.0.9.apk",
-  "md5": "84373f8e5c9c363fc0c1fe2c6705a608",
+  "versionCode": 11,
+  "versionName": "2.0.10",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.10/wuling-wear_2.0.10.apk",
+  "md5": "834799795c9a4e8056974d3e9231d4e9",
   "size": 9017520,
   "changelog": [
-    "## 五菱车控手表端 2.0.9",
-    "- 修表盘小部件「加了但一片空白」：没数据时自己拉一次网络再显示，真拿不到才显示「--%／未连接 · 点开同步」",
-    "- 小部件刷新从 5 分钟缩到 60 秒，点开 App 立刻强推一次",
-    "- 表盘小部件 + 开机自启 + 保活（同 2.0.8）"
+    "## 五菱车控手表端 2.0.10",
+    "- 小米 HyperOS 手表的小部件只收录系统自带，第三方无法注册；「找不到小部件」属系统限制",
+    "- 替代：常驻通知做成车况卡，下拉通知中心看「78% · 已锁 · 320km」，点一下进 App",
+    "- 通知 30 秒跟随车况更新，无声不打扰；保留开机自启与保活"
   ]
 }
