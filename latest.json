@@ -1,14 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "2.0.1",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.1/wuling-wear_2.0.1.apk",
-  "md5": "ea04bae2c4ac1286912f8913894c05e0",
+  "versionCode": 3,
+  "versionName": "2.0.2",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.2/wuling-wear_2.0.2.apk",
+  "md5": "1bc49b01bce09501795556f690af13e1",
   "size": 7050490,
   "changelog": [
-    "## 五菱车控手表端 2.0.1",
-    "- 蓝牙钥匙页新增阈值面板，点「无感控车」卡片展开",
-    "- 解锁/锁定 RSSI 与稳住时长可直接在表上调，点一次立即保存",
-    "- 无感判断按设定稳住时长执行，不再固定 30 秒冷却",
-    "- 其余保持 2.0.0"
+    "## 五菱车控手表端 2.0.2",
+    "- 车况、车辆状态、RSSI 统一 1 秒刷新",
+    "- 自动重连 1 秒一巡检"
   ]
 }
