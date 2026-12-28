@@ -1,13 +1,14 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0.3",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.3/wuling-wear_2.0.3.apk",
-  "md5": "4abeb502b5f8544cc6bc9d1fb4a2585b",
+  "versionCode": 5,
+  "versionName": "2.0.4",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.4/wuling-wear_2.0.4.apk",
+  "md5": "6264a957dd86c45715af5ff978293f93",
   "size": 7083258,
   "changelog": [
-    "## 五菱车控手表端 2.0.3",
-    "- 蓝牙改用与手机同一套真协议",
-    "- 登录后自动获取数字钥匙并缓存到本机",
-    "- 没网也能开锁上锁、无感控车"
+    "## 五菱车控手表端 2.0.4",
+    "- 无感解锁发出即记账，车已解锁不再重复执行",
+    "- 车端拒绝才回退状态，超时无回调不回退",
+    "- 手动解锁与补发同走一套去重",
+    "- 上锁同理，避免重复上锁"
   ]
 }
