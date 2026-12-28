@@ -1,12 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.2",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.2/wuling-wear_2.0.2.apk",
-  "md5": "1bc49b01bce09501795556f690af13e1",
-  "size": 7050490,
+  "versionCode": 4,
+  "versionName": "2.0.3",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.3/wuling-wear_2.0.3.apk",
+  "md5": "4abeb502b5f8544cc6bc9d1fb4a2585b",
+  "size": 7083258,
   "changelog": [
-    "## 五菱车控手表端 2.0.2",
-    "- 车况、车辆状态、RSSI 统一 1 秒刷新",
-    "- 自动重连 1 秒一巡检"
+    "## 五菱车控手表端 2.0.3",
+    "- 蓝牙改用与手机同一套真协议",
+    "- 登录后自动获取数字钥匙并缓存到本机",
+    "- 没网也能开锁上锁、无感控车"
   ]
 }
