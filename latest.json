@@ -1,14 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "2.0.4",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.4/wuling-wear_2.0.4.apk",
-  "md5": "6264a957dd86c45715af5ff978293f93",
+  "versionCode": 6,
+  "versionName": "2.0.5",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.5/wuling-wear_2.0.5.apk",
+  "md5": "205f1ca5a16099b66d60295a25b52c4e",
   "size": 7083258,
   "changelog": [
-    "## 五菱车控手表端 2.0.4",
-    "- 无感解锁发出即记账，车已解锁不再重复执行",
-    "- 车端拒绝才回退状态，超时无回调不回退",
-    "- 手动解锁与补发同走一套去重",
-    "- 上锁同理，避免重复上锁"
+    "## 五菱车控手表端 2.0.5",
+    "- 修一直连不上：巡检不再打断在途扫描与连接",
+    "- 一轮尝试给足 15 秒，失败隔 2 秒重试",
+    "- 点连接为强制重连，连上后不会被保活踢掉",
+    "- 圆屏排版收窄居中，标题与状态不再被裁"
   ]
 }
