@@ -1,14 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "2.0.8",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.8/wuling-wear_2.0.8.apk",
-  "md5": "990c47d70143e9cecd7d6ac1de3c0b63",
+  "versionCode": 10,
+  "versionName": "2.0.9",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.9/wuling-wear_2.0.9.apk",
+  "md5": "84373f8e5c9c363fc0c1fe2c6705a608",
   "size": 9017520,
   "changelog": [
-    "## 五菱车控手表端 2.0.8",
-    "- 磁贴下线，改做表盘小部件：表盘上直接看电量、车锁、续航",
-    "- 新增开机自启：开机后自动恢复后台，不用手点 App",
-    "- 新增保活：前台服务常驻，蓝牙巡检和车况刷新不被系统掐断",
-    "- 车况 30 秒后台刷新，小部件最多 5 分钟自动更新"
+    "## 五菱车控手表端 2.0.9",
+    "- 修表盘小部件「加了但一片空白」：没数据时自己拉一次网络再显示，真拿不到才显示「--%／未连接 · 点开同步」",
+    "- 小部件刷新从 5 分钟缩到 60 秒，点开 App 立刻强推一次",
+    "- 表盘小部件 + 开机自启 + 保活（同 2.0.8）"
   ]
 }
