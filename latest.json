@@ -1,13 +1,14 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0.10",
-  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.10/wuling-wear_2.0.10.apk",
-  "md5": "834799795c9a4e8056974d3e9231d4e9",
+  "versionCode": 12,
+  "versionName": "2.0.11",
+  "url": "https://github.com/1019188262/wuling-wear-update/releases/download/v2.0.11/wuling-wear_2.0.11.apk",
+  "md5": "ffbb535dbff64ef9df244fef39538560",
   "size": 9017520,
   "changelog": [
-    "## 五菱车控手表端 2.0.10",
-    "- 小米 HyperOS 手表的小部件只收录系统自带，第三方无法注册；「找不到小部件」属系统限制",
-    "- 替代：常驻通知做成车况卡，下拉通知中心看「78% · 已锁 · 320km」，点一下进 App",
-    "- 通知 30 秒跟随车况更新，无声不打扰；保留开机自启与保活"
+    "## 五菱车控手表端 2.0.11",
+    "- 同步手机端「行驶中」状态：车在开时显示「行驶中」，有车速就带 km/h，不再一律标成「停放中」",
+    "- 判定同手机端：有车速按车速（≥3km/h），没有就按 D/R 挡 + 坐标位移，停车等灯不会误判",
+    "- 充电中 / 已插枪 优先级高于行驶中",
+    "- 其他功能不变"
   ]
 }
